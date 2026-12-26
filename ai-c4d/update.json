@@ -1,34 +1,34 @@
 {
-  "latestVersion": "28.296",
-  "version": "28.296",
+  "latestVersion": "28.297",
+  "version": "28.297",
   "minSupportedVersion": "28.152",
-  "releaseDate": "2026-11-11",
-  "title": "花花智能建模-AI端 v28.296",
+  "releaseDate": "2026-12-26",
+  "title": "花花智能建模-AI端 v28.297",
   "notes": [
-    "修复粘贴表格后生成按钮仍不可用的问题。",
-    "调整选区后可直接重试，保留课程表文字与合并单元格。"
+    "AI 端全部功能免费开放，无需登录、注册、绑定设备或兑换码。",
+    "支持离线使用，保留在线检查更新，检查时不再发送账号令牌和设备标识。"
   ],
   "downloads": {
     "windows": {
-      "url": "https://github.com/luxianghou123-boop/huahua-c4d-toolbox-release/releases/download/ai-c4d-v28.296/HuaHua_AI_C4D_Tools_v28.296_win_force_install_log.exe",
-      "size": 638828,
-      "fileSize": 638828,
-      "sha256": "d704caaf0e968aa936331177925a57b7901178ef04b5da68bb92f6ddd76b76c9"
+      "url": "https://github.com/luxianghou123-boop/huahua-c4d-toolbox-release/releases/download/ai-c4d-v28.297/HuaHua_AI_C4D_Tools_v28.297_win_force_install_log.exe",
+      "size": 630394,
+      "fileSize": 630394,
+      "sha256": "872fc8efa21cba3216fbd780a1c6efdcc6719fb787915c3ec298f8ab29a1ad4a"
     },
     "macos": {
-      "url": "https://github.com/luxianghou123-boop/huahua-c4d-toolbox-release/releases/download/ai-c4d-v28.296/HuaHua_AI_C4D_Tools_v28.296_macOS_Installer.zip",
-      "size": 557323,
-      "fileSize": 557323,
-      "sha256": "00c8ea49c2289d4e8afec658271615c835c42a9d349cd26084c1278b38aea859"
+      "url": "https://github.com/luxianghou123-boop/huahua-c4d-toolbox-release/releases/download/ai-c4d-v28.297/HuaHua_AI_C4D_Tools_v28.297_macOS_Installer.zip",
+      "size": 547470,
+      "fileSize": 547470,
+      "sha256": "07c4f309a78efb067a4ac0eed87abaa35009cd220ca826f809ce13445a2bb79f"
     },
     "mac": {
-      "url": "https://github.com/luxianghou123-boop/huahua-c4d-toolbox-release/releases/download/ai-c4d-v28.296/HuaHua_AI_C4D_Tools_v28.296_macOS_Installer.zip",
-      "size": 557323,
-      "fileSize": 557323,
-      "sha256": "00c8ea49c2289d4e8afec658271615c835c42a9d349cd26084c1278b38aea859"
+      "url": "https://github.com/luxianghou123-boop/huahua-c4d-toolbox-release/releases/download/ai-c4d-v28.297/HuaHua_AI_C4D_Tools_v28.297_macOS_Installer.zip",
+      "size": 547470,
+      "fileSize": 547470,
+      "sha256": "07c4f309a78efb067a4ac0eed87abaa35009cd220ca826f809ce13445a2bb79f"
     }
   },
-  "checksums": "https://raw.githubusercontent.com/luxianghou123-boop/huahua-c4d-toolbox-release/main/ai-c4d/v28.296/checksums.txt",
-  "releasePage": "https://github.com/luxianghou123-boop/huahua-c4d-toolbox-release/releases/tag/ai-c4d-v28.296",
+  "checksums": "https://raw.githubusercontent.com/luxianghou123-boop/huahua-c4d-toolbox-release/main/ai-c4d/v28.297/checksums.txt",
+  "releasePage": "https://github.com/luxianghou123-boop/huahua-c4d-toolbox-release/releases/tag/ai-c4d-v28.297",
   "forceUpdate": false
 }
